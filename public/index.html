@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sensi Comics</title>
+<meta name="description" content="Sensi Comics - tirinhas fresquinhas toda semana (ou quando der)">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="navbar-topo">
+  <span>Sensi Comics</span> &middot; <a href="./">Página inicial</a> &middot; <a href="#" id="aleatoria">Comic aleatória</a>
+</div>
+
+<div id="pagina">
+
+  <div id="cabecalho">
+    <h1><a href="./">Sensi Comics</a></h1>
+    <p class="descricao">tirinhas, rabiscos e besteiras em geral &bull; desde 2026 (mas com alma de 2009)</p>
+  </div>
+
+  <div id="menu">
+    <a href="./">Início</a>
+    <a href="?pagina=arquivo">Arquivo</a>
+    <a href="?pagina=sobre">Sobre</a>
+  </div>
+
+  <marquee id="letreiro" scrollamount="4">&#9733; Bem-vindo ao Sensi Comics! &#9733; Comic nova sempre que der &#9733; Adicione aos favoritos (Ctrl+D) &#9733;</marquee>
+
+  <div id="conteudo">
+    <div id="principal"></div>
+
+    <div id="lateral">
+      <div class="widget">
+        <h2>Sobre mim</h2>
+        <p><b>Sensi</b><br>Desenhista nas horas vagas, sem horas vagas.</p>
+        <p><a href="?pagina=sobre">Visualizar meu perfil completo</a></p>
+      </div>
+
+      <div class="widget">
+        <h2>Arquivo do blog</h2>
+        <ul id="arquivo-lateral"></ul>
+      </div>
+
+      <div class="widget">
+        <h2>Marcadores</h2>
+        <div id="marcadores"></div>
+      </div>
+
+      <div class="widget">
+        <h2>Links legais</h2>
+        <ul>
+          <li><a href="https://www.cloudflare.com" target="_blank" rel="noopener">Cloudflare</a></li>
+          <li><a href="#" onclick="alert('Adicione o Sensi Comics aos favoritos com Ctrl+D!');return false;">Me adiciona nos favoritos</a></li>
+        </ul>
+      </div>
+
+      <div class="widget centro">
+        <h2>Contador</h2>
+        <div id="contador"></div>
+        <small>suas visitas neste PC</small>
+      </div>
+
+      <div class="widget centro botoes88">
+        <span class="b88 b-html">HTML5<br><small>valid</small></span>
+        <span class="b88 b-ff">get<br><small>FIREFOX</small></span>
+        <span class="b88 b-cf">powered by<br><small>CLOUDFLARE</small></span>
+        <span class="b88 b-res">melhor em<br><small>1024x768</small></span>
+      </div>
+
+      <div class="widget centro webmaster">
+        <h2>Webmaster</h2>
+        <img src="https://imgsharehub.com/i/ag5eiwlg.webp" alt="o webmaster" title="o webmaster te observa 👀" width="64" height="64">
+      </div>
+    </div>
+  </div>
+
+  <div id="rodape">
+    Sensi Comics &copy; <span id="ano"></span> &bull; Todos os direitos reservados (e os esquerdos também)<br>
+    Tema "Simples 2009" &bull; feito com HTML5 e muito café
+  </div>
+</div>
+
+<script src="posts.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
