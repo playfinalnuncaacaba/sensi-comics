@@ -1,0 +1,194 @@
+/* Sensi Comics - tema "Simples 2009" */
+body {
+  margin: 0;
+  background: #6a9fc9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8'%3E%3Crect width='8' height='8' fill='%236a9fc9'/%3E%3Cpath d='M0 0h4v4H0zM4 4h4v4H4z' fill='%23629ac5'/%3E%3C/svg%3E");
+  font: 12px/1.5 Verdana, Tahoma, Arial, sans-serif;
+  color: #333;
+}
+a { color: #2a6ea6; }
+a:hover { color: #e65c00; }
+
+#navbar-topo {
+  background: #1d3b55;
+  color: #cfe3f3;
+  font-size: 11px;
+  padding: 4px 10px;
+  border-bottom: 1px solid #0d2233;
+}
+#navbar-topo span { font-weight: bold; }
+#navbar-topo a { color: #fff; text-decoration: none; }
+#navbar-topo a:hover { text-decoration: underline; }
+
+#pagina {
+  width: 920px;
+  max-width: 100%;
+  margin: 15px auto;
+  background: #fff;
+  border: 1px solid #2c5d84;
+  box-shadow: 0 0 12px rgba(0,0,0,.35);
+}
+
+#cabecalho {
+  background: linear-gradient(#ffb347, #ff7b00);
+  border-bottom: 3px solid #b35400;
+  padding: 26px 24px 18px;
+}
+#cabecalho h1 {
+  margin: 0;
+  font: bold 44px "Trebuchet MS", "Comic Sans MS", sans-serif;
+  letter-spacing: -1px;
+  text-shadow: 2px 2px 0 #b35400, 4px 4px 0 rgba(0,0,0,.2);
+}
+#cabecalho h1 a { color: #fff; text-decoration: none; }
+#cabecalho .descricao { margin: 4px 0 0; color: #fff3e0; font-style: italic; }
+
+#menu {
+  background: linear-gradient(#f4f4f4, #dcdcdc);
+  border-bottom: 1px solid #bbb;
+  padding: 0 10px;
+}
+#menu a {
+  display: inline-block;
+  padding: 7px 14px;
+  font-weight: bold;
+  color: #444;
+  text-decoration: none;
+  border-right: 1px solid #c8c8c8;
+}
+#menu a:hover { background: #fff; color: #e65c00; }
+
+#letreiro {
+  background: #fffbe0;
+  border-bottom: 1px dashed #e5c84a;
+  color: #8a6d00;
+  font-size: 11px;
+  padding: 3px 0;
+  display: block;
+}
+
+#conteudo { display: flex; gap: 20px; padding: 18px 20px; }
+#principal { flex: 1; min-width: 0; }
+#lateral { width: 230px; flex-shrink: 0; }
+
+/* Posts */
+.data-post {
+  font: bold 11px Verdana, sans-serif;
+  color: #888;
+  text-transform: uppercase;
+  border-bottom: 1px solid #eee;
+  margin: 0 0 6px;
+  padding-bottom: 2px;
+}
+.post { margin-bottom: 34px; }
+.post h3 {
+  margin: 0 0 8px;
+  font: bold 20px "Trebuchet MS", sans-serif;
+  color: #e65c00;
+}
+.post h3 a { color: #e65c00; text-decoration: none; }
+.post h3 a:hover { text-decoration: underline; }
+.post .comic {
+  display: block;
+  max-width: 100%;
+  margin: 10px auto;
+  border: 1px solid #ccc;
+  padding: 4px;
+  background: #fff;
+  box-shadow: 2px 2px 0 #ddd;
+}
+.post .texto { margin: 8px 0; }
+.rodape-post {
+  background: #f5f5f5;
+  border: 1px solid #e5e5e5;
+  font-size: 11px;
+  color: #777;
+  padding: 5px 8px;
+  margin-top: 10px;
+}
+.rodape-post a { color: #777; }
+
+.navegacao {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  border-top: 1px solid #eee;
+  padding-top: 8px;
+  margin-top: 10px;
+}
+.navegacao .meio { text-align: center; flex: 1; }
+
+.aviso {
+  background: #fffbe0;
+  border: 1px solid #e5c84a;
+  padding: 8px 10px;
+  margin-bottom: 15px;
+}
+
+/* Sidebar */
+.widget { margin-bottom: 22px; }
+.widget h2 {
+  font: bold 12px Verdana, sans-serif;
+  text-transform: uppercase;
+  color: #fff;
+  background: #2a6ea6;
+  margin: 0 0 6px;
+  padding: 4px 7px;
+  border-bottom: 2px solid #1d4f78;
+}
+.widget ul { margin: 0; padding-left: 16px; }
+.widget ul ul { padding-left: 14px; }
+.widget li { margin: 2px 0; }
+.centro { text-align: center; }
+#marcadores a { margin-right: 4px; white-space: nowrap; }
+
+#contador span {
+  display: inline-block;
+  background: #000;
+  color: #3f3;
+  font: bold 16px "Courier New", monospace;
+  padding: 2px 4px;
+  margin: 0 1px;
+  border: 1px solid #555;
+}
+
+.botoes88 { display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; }
+.b88 {
+  width: 88px; height: 31px;
+  font: bold 9px/12px Verdana, sans-serif;
+  box-sizing: border-box;
+  padding-top: 3px;
+  border: 1px solid #000;
+  color: #fff;
+}
+.b88 small { font-size: 9px; }
+.b-html { background: linear-gradient(#e44d26, #a8331a); }
+.b-ff { background: linear-gradient(#ff9500, #c43c00); }
+.b-cf { background: linear-gradient(#f6821f, #9b4a06); }
+.b-res { background: linear-gradient(#5a5a5a, #222); }
+
+.webmaster img {
+  border-radius: 50%;
+  border: 2px solid #ff7b00;
+  object-fit: cover;
+  opacity: .85;
+  transition: transform .3s;
+}
+.webmaster img:hover { transform: rotate(360deg) scale(1.2); opacity: 1; }
+
+#rodape {
+  background: #eee;
+  border-top: 1px solid #ccc;
+  text-align: center;
+  font-size: 10px;
+  color: #777;
+  padding: 10px;
+}
+
+/* Arquivo completo */
+.lista-arquivo li { margin: 4px 0; }
+
+@media (max-width: 720px) {
+  #conteudo { flex-direction: column; }
+  #lateral { width: auto; }
+  #cabecalho h1 { font-size: 32px; }
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="220" viewBox="0 0 600 220" font-family="Comic Sans MS, cursive">
+  <rect width="600" height="220" fill="#fff"/>
+  <g stroke="#000" stroke-width="3" fill="none">
+    <rect x="8" y="8" width="186" height="204"/>
+    <rect x="207" y="8" width="186" height="204"/>
+    <rect x="406" y="8" width="186" height="204"/>
+  </g>
+  <g stroke="#000" stroke-width="3" fill="none" stroke-linecap="round">
+    <circle cx="100" cy="120" r="18"/><path d="M100 138v40M100 150l-20 15M100 150l20 15M100 178l-14 26M100 178l14 26"/>
+    <circle cx="300" cy="120" r="18"/><path d="M300 138v40M300 150l-25-10M300 150l22 15M300 178l-14 26M300 178l14 26"/>
+    <rect x="262" y="128" width="16" height="22" fill="#fff"/>
+    <circle cx="500" cy="120" r="18"/><path d="M500 138v40M500 150l-22-22M500 150l22-22M500 178l-14 26M500 178l14 26"/>
+    <path d="M490 124q10 10 20 0"/>
+  </g>
+  <g font-size="13" text-anchor="middle">
+    <rect x="30" y="25" width="140" height="50" rx="12" fill="#fff" stroke="#000" stroke-width="2"/>
+    <text x="100" y="47">vou criar um</text><text x="100" y="63">blog de comic</text>
+    <rect x="225" y="25" width="150" height="50" rx="12" fill="#fff" stroke="#000" stroke-width="2"/>
+    <text x="300" y="47">*desenhando*</text><text x="300" y="63">...</text>
+    <rect x="425" y="25" width="150" height="50" rx="12" fill="#fff" stroke="#000" stroke-width="2"/>
+    <text x="500" y="47">CONSEGUI!!</text><text x="500" y="63">bem-vindos :D</text>
+  </g>
+</svg>
