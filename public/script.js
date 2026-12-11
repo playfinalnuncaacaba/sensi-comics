@@ -4,7 +4,7 @@
   const MESES = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
   const DIAS = ["domingo","segunda-feira","terça-feira","quarta-feira","quinta-feira","sexta-feira","sábado"];
 
-  const posts = (window.POSTS || []).slice().sort((a, b) => (b.data + (b.hora || "")).localeCompare(a.data + (a.hora || "")));
+  const posts = (typeof POSTS !== "undefined" ? POSTS : []).slice().sort((a, b) => (b.data + (b.hora || "")).localeCompare(a.data + (a.hora || "")));
   const $ = (id) => document.getElementById(id);
   const params = new URLSearchParams(location.search);
   const main = $("principal");
