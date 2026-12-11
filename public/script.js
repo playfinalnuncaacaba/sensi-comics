@@ -4,7 +4,7 @@
   const MESES = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
   const DIAS = ["domingo","segunda-feira","terça-feira","quarta-feira","quinta-feira","sexta-feira","sábado"];
 
-  const posts = (window.POSTS || []).slice().sort((a, b) => b.data.localeCompare(a.data));
+  const posts = (window.POSTS || []).slice().sort((a, b) => (b.data + (b.hora || "")).localeCompare(a.data + (a.hora || "")));
   const $ = (id) => document.getElementById(id);
   const params = new URLSearchParams(location.search);
   const main = $("principal");
@@ -20,8 +20,10 @@
     return `
       <div class="data-post">${dataLonga(p)}</div>
       <div class="post">
-        <h3>${completo ? esc(p.titulo) : `<a href="${link(p)}">${esc(p.titulo)}</a>`}</h3>
+        <h3>${completo ? esc(p.titulo) : `<a href="${link(p)}">${esc(p.titulo)}</a>`}${p.incompleta ? ` <span class="selo-incompleta">INCOMPLETA</span>` : ""}</h3>
+        ${p.incompleta ? `<div class="aviso-incompleta">🚧 <b>Edição incompleta!</b> Essa HQ ainda está em produção — novas páginas serão adicionadas em breve.</div>` : ""}
         ${imgs}
+        ${p.incompleta ? `<div class="aviso-incompleta fim">🚧 <b>Continua...</b> Volte depois pra ver as próximas páginas!</div>` : ""}
         ${p.texto ? `<div class="texto">${p.texto}</div>` : ""}
         <div class="rodape-post">
           Postado por <b>${AUTOR}</b> às <a href="${link(p)}">${esc(p.hora || "00:00")}</a>
